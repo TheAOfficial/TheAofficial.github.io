@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://theaofficial.github.io/#website",
+      "url": "https://theaofficial.github.io/",
+      "name": "A",
+      "alternateName": [
+        "theaofficial.github.io"
+      ],
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://theaofficial.github.io/#person"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://theaofficial.github.io/#profilepage",
+      "url": "https://theaofficial.github.io/",
+      "name": "A",
+      "isPartOf": {
+        "@id": "https://theaofficial.github.io/#website"
+      },
+      "about": {
+        "@id": "https://theaofficial.github.io/#person"
+      },
+      "mainEntity": {
+        "@id": "https://theaofficial.github.io/#person"
+      },
+      "inLanguage": "en",
+      "dateModified": "2026-12-26"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://theaofficial.github.io/#person",
+      "name": "A",
+      "givenName": "Vikas",
+      "familyName": "Kumar",
+      "alternateName": [
+        "A [Vikas Kumar]",
+        "Vikas Kumar",
+        "AVX A",
+        "AVX Vikas"
+      ],
+      "url": "https://theaofficial.github.io/",
+      "image": "https://theaofficial.github.io/og-image.jpg",
+      "logo": "https://theaofficial.github.io/assets/logo.png",
+      "description": "A [Vikas Kumar] is an AI developer and the founder of VaeonAI.",
+      "jobTitle": "AI Developer",
+      "worksFor": {
+        "@id": "https://theaofficial.github.io/#vaeonai"
+      },
+      "sameAs": [
+        "https://github.com/avxtsxa",
+        "https://x.com/avxtsxa",
+        "https://www.instagram.com/avxtsxa/"
+      ],
+      "knowsAbout": [
+        "Artificial intelligence",
+        "Machine learning",
+        "Large language models",
+        "Natural language processing",
+        "Chatbot development",
+        "Node.js",
+        "Web development"
+      ],
+      "mainEntityOfPage": {
+        "@id": "https://theaofficial.github.io/#profilepage"
+      },
+      "nationality": {
+        "@type": "Country",
+        "name": "India"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://theaofficial.github.io/#vaeonai",
+      "name": "VaeonAI",
+      "logo": "https://theaofficial.github.io/assets/logo.png",
+      "url": "https://theaofficial.github.io/",
+      "founder": {
+        "@id": "https://theaofficial.github.io/#person"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who is A?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A is the official name of the website and brand of Vikas Kumar, also known as A, an AI developer and founder of VaeonAI."
+          }
+        }
+      ],
+      "@id": "https://theaofficial.github.io/#faq"
+    }
+  ]
+}
